@@ -1,5 +1,5 @@
 # Introducción
-Está wiki está destinada para el ejercicio número 1 del trabajo teórico. Este ejercicio será desarrollado por ``Marcos Isabel Lumbreras`` y ``Alejandro Gutiérrez Romero-Salazar``
+Está wiki está destinada para el ejercicio número 2 del trabajo teórico. Este ejercicio será desarrollado por ``Marcos Isabel Lumbreras`` y ``Alejandro Gutiérrez Romero-Salazar``
 
 # Enunciado del Ejercicio
 
