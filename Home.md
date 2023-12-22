@@ -21,5 +21,5 @@ pantalla en las clases de la lógica de dominio)
 3) [Calcular el número máximo de casos de prueba y hacer dos conjuntos de prueba (each use y pairwaise).]()
 4) [Realizar un conjunto de prueba para alcanzar la cobertura de decisiones.]()
 5) [Realizar un conjunto de prueba para alcanzar la cobertura MC/DC.]()
-
+6) [Conjunto de pruebas para alcanzar cobertura Pairwaise]()
 
